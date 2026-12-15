@@ -131,9 +131,15 @@ export default function Hero({ ready }) {
             <span className="hand hero-cv-note">meu currículo</span>
             <Scribble type="arrow" className="hero-cv-arrow" play={ready} delay={1.6} strokeWidth={4} />
             <Magnetic>
-              <a className="btn btn-primary btn-lg" href={profile.cvUrl} download data-cursor="PDF">
-                Baixar currículo
-                <span className="btn-icon" aria-hidden>↓</span>
+              <a
+                className="btn btn-primary btn-lg"
+                href={profile.cvUrl}
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="Abrir"
+              >
+                Ver currículo
+                <span className="btn-icon" aria-hidden>↗</span>
               </a>
             </Magnetic>
           </div>

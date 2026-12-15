@@ -16,7 +16,7 @@ npm run build    # gera /dist para deploy
 |---|---|
 | **Todos os textos** (sobre, experiências, projetos, redes, orçamento) | `src/data/content.js` |
 | Cores / tokens do guia de design | topo de `src/index.css` (`:root`) |
-| Currículo para download | coloque em `public/curriculo.pdf` |
+| Currículo (botão "Ver currículo") | `public/documents/` + campo `cvUrl` em `content.js` |
 | Foto do hero | `public/images/gustavo.webp` |
 | Ícones das stacks (WebP) | `public/icons/` |
 | Imagens dos projetos | `public/images/projetos/` + campo `image` em `content.js` |

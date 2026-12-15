@@ -10,8 +10,8 @@ export const profile = {
   location: 'São Paulo, Brasil',
   tagline: 'Python • Django • React • TypeScript',
   photo: '/images/gustavo.webp',
-  // Coloque o arquivo do currículo em /public/curriculo.pdf
-  cvUrl: '/curriculo.pdf',
+  // Currículo em /public/documents — abre no visualizador de PDF do navegador
+  cvUrl: encodeURI('/documents/Currículo Gustavo Bozzo Dezembro 2026.pdf'),
   available: true,
 }
 

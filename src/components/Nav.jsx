@@ -89,8 +89,8 @@ export default function Nav() {
                 </motion.li>
               ))}
             </ul>
-            <a className="btn btn-outline" href={profile.cvUrl} download>
-              Baixar currículo ↓
+            <a className="btn btn-outline" href={profile.cvUrl} target="_blank" rel="noreferrer">
+              Ver currículo ↗
             </a>
           </motion.div>
         )}
